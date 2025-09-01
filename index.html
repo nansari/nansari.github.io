@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasimuddin Ansari - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f0f2f5;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .navbar {
+            background-color: #ffffff;
+            box-shadow: 0 2px 4px rgba(0,0,0,.1);
+            transition: background-color 0.3s;
+        }
+        .hero {
+            background-color: #ffffff;
+            padding: 40px 0 20px 0;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+        .hero h1 {
+            font-weight: 600;
+            font-size: 3.5rem;
+            animation: fadeInDown 1s;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: #6c757d;
+        }
+        .profile-pic {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 5px solid #ffffff;
+            box-shadow: 0 4px 8px rgba(0,0,0,.1);
+            animation: zoomIn 1s;
+        }
+        .projects {
+            padding: 0 0 20px 0;
+            animation: fadeInUp 1s;
+        }
+        .bio {
+            padding-top: 30px;
+            height: 100px; /* Adjust as needed */
+            position: relative;
+        }
+        .sentence-card {
+            position: absolute;
+            width: 100%;
+            opacity: 0;
+            transition: opacity 1s;
+            font-weight: bold;
+        }
+        .sentence-card.active {
+            opacity: 1;
+        }
+        .card {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,.1);
+            transition: transform .3s, box-shadow .3s;
+            background-color: #f8f9fa;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0,0,0,.2);
+        }
+        .card-title {
+            font-weight: 600;
+        }
+        .footer {
+            background-color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 -2px 4px rgba(0,0,0,.1);
+            transition: background-color 0.3s;
+        }
+        .footer a {
+            color: #0d6efd;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Dark Mode */
+        body.dark-mode {
+            background-color: #121212;
+            color: #ffffff;
+        }
+        .dark-mode .navbar, .dark-mode .hero, .dark-mode .footer {
+            background-color: #1e1e1e;
+        }
+        .dark-mode .card {
+            background-color: #343a40;
+            color: #ffffff;
+        }
+        .dark-mode .hero p {
+            color: #a0a0a0;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes zoomIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .form-switch {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container justify-content-center">
+            <a class="navbar-brand mx-auto" href="#">Sr. Lead Software Engineer | Athena eTrading | vice president | J. P. Morgan | Singapore PR</a>
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="darkModeToggle">
+                <label class="form-check-label" for="darkModeToggle">Dark Mode</label>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="container">
+            <img src="linkedinPhoto.jpeg" alt="Nasimuddin Ansari" class="profile-pic">
+            <h1 class="display-4">Nasimuddin Ansari</h1>
+            <p class="lead fw-bold text-primary" style="font-size:1.25rem;">Linux Platform Specialist | Automation Enthusiast | Site Reliability Engineer</p>
+            <div class="bio">
+                <div id="sentence-container" class="lead text-center">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="projects">
+        <div class="container">
+            <h2 class="text-center mb-5">Github Projects</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">HOMELAB</h5>
+                            <p class="card-text">A collection of scripts and configurations for my personal homelab setup.</p>
+                            <a href="https://github.com/nansari/HOMELAB" class="btn btn-primary" target="_blank">View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Vagrant</h5>
+                            <p class="card-text">Vagrantfiles and provisioning scripts for creating reproducible development environments.</p>
+                            <a href="https://github.com/nansari/vagrant" class="btn btn-primary" target="_blank">View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Kubernetes</h5>
+                            <p class="card-text">Kubernetes manifests and configurations for deploying applications.</p>
+                            <a href="https://github.com/nansari/Kubernetes" class="btn btn-primary" target="_blank">View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <p class="mb-0">Connect with me on 
+                <a href="https://www.linkedin.com/in/nasimuddin-ansari-09a901b/" target="_blank">LinkedIn</a>.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        darkModeToggle.addEventListener('change', () => {
+            body.classList.toggle('dark-mode');
+        });
+
+        const sentences = [
+            "Senior Lead Software Engineer with two decades of strong hands-on expertise in IT infrastructure, automation, and SRE.",
+            "Specialized in Linux platform, Python Development, Kubernetes, Terraform, Puppet, and Nagios",
+            "Proven success in managing mission-critical eTrading, payments, and card platforms across on-prem (RISC, x86, IBM z10) & cloud (VMware, AWS, EKS).",
+            "Certified in AWS Associate, CKA, CKAD, and Terraform.",
+            "Published author and contributor to Linux For You magazine.",
+            "Demonstrate deep domain knowledge and thought leadership in enterprise systems engineering.",
+            "Proven ability to lead and mentor teams, fostering a culture of continuous learning and improvement.",
+            "Strong problem-solving skills with a track record of resolving complex technical issues efficiently.",
+        ];
+
+        const sentenceContainer = document.getElementById('sentence-container');
+        let currentSentence = 0;
+
+        sentences.forEach((sentence, index) => {
+            const card = document.createElement('div');
+            card.classList.add('sentence-card');
+            if (index === 0) {
+                card.classList.add('active');
+            }
+            card.textContent = sentence;
+            sentenceContainer.appendChild(card);
+        });
+
+        const colors = ['#007bff', '#6f42c1', '#d63384', '#fd7e14', '#20c997', '#198754', '#dc3545', '#ffc107'];
+        let currentColorIndex = 0;
+
+        setInterval(() => {
+            const cards = document.querySelectorAll('.sentence-card');
+            cards[currentSentence].classList.remove('active');
+            currentSentence = (currentSentence + 1) % cards.length;
+            cards[currentSentence].classList.add('active');
+
+            // Change color
+            cards[currentSentence].style.color = colors[currentColorIndex];
+            currentColorIndex = (currentColorIndex + 1) % colors.length;
+        }, 5000); // Change sentence every 5 seconds
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
